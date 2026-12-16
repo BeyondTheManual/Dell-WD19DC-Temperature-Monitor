@@ -1,5 +1,7 @@
 # Dell WD19DC Temperature Monitor
 
+**English** | [Deutsch 🇩🇪](README_DE.md)
+
 Monitor a dock-associated temperature channel of the Dell Performance Dock WD19DC under Windows using the Dell BIOS SMM interface exposed through WMI. No additional hardware driver or Dell Command | Monitor installation was needed on the tested system.
 
 This independent project was developed by **BeyondTheManual** in collaboration with ChatGPT (OpenAI). It documents a practical investigation of persistent dock fan noise and an experimentally identified temperature channel.
